@@ -1,4 +1,3 @@
-````markdown
 # Titanic Dataset Decision Tree Classifier
 
 ## 📌 Overview
@@ -31,7 +30,7 @@ pip install pandas scikit-learn joblib
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/decision-tree-project.git
+   git clone https://github.com/Charanraju360/decisionTree.git
    cd decision-tree-project
    ```
 
@@ -69,6 +68,5 @@ import joblib
 
 # Load
 loaded_model = joblib.load("decision_tree_model.pkl")
-```
-
+loaded_model.predict(Your_Data)
 ```
